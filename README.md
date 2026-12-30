@@ -8,6 +8,12 @@ Docs: [https://courtequity.com/mcp/](https://courtequity.com/mcp/?utm_source=git
 
 No API key and no sign up. Read-only, public fields only. Amount due, equity, case number, parties and attorney stay locked: each row links to a $5 property dossier and a $15 county CSV on courtequity.com. Rate limit: 60 calls per minute per IP, 10 rows per search.
 
+## Glama
+
+[![blureshot/courtequity-mcp MCP server](https://glama.ai/mcp/servers/blureshot/courtequity-mcp/badges/score.svg)](https://glama.ai/mcp/servers/blureshot/courtequity-mcp)
+
+[Browse the tools and quality score on Glama](https://glama.ai/mcp/servers/blureshot/courtequity-mcp) or test the endpoint in [MCP Inspector](https://glama.ai/mcp/inspector).
+
 ## Tools
 
 | Tool | What it returns |
