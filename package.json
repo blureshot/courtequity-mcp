@@ -1,0 +1,37 @@
+{
+  "name": "courtequity-mcp",
+  "version": "1.0.0",
+  "description": "Read-only US sheriff sale and foreclosure auction data: county calendars, auctions, surplus funds. Stdio bridge to the hosted server.",
+  "mcpName": "com.courtequity/sheriff-sale-data",
+  "bin": {
+    "courtequity-mcp": "bin/courtequity-mcp.js"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node test/check-remote.mjs"
+  },
+  "dependencies": {
+    "mcp-remote": "^0.19.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "foreclosure",
+    "sheriff-sale",
+    "auction",
+    "real-estate",
+    "surplus-funds",
+    "tax-deed",
+    "property",
+    "courtequity"
+  ],
+  "homepage": "https://courtequity.com/mcp/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/blureshot/courtequity-mcp.git"
+  },
+  "license": "MIT"
+}

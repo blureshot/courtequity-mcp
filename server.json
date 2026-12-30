@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.courtequity/sheriff-sale-data",
+  "title": "CourtEquity Sheriff Sale Data",
+  "description": "Read-only US sheriff sale and foreclosure auction data: county calendars, auctions, surplus funds.",
+  "version": "1.0.0",
+  "websiteUrl": "https://courtequity.com/mcp/",
+  "icons": [
+    {
+      "src": "https://courtequity.com/static/favicon.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://courtequity.com/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/blureshot/courtequity-mcp",
+    "source": "github"
+  }
+}
